@@ -1,11 +1,11 @@
 {
- "v": "10.0.2",
- "size": 1045626,
+ "v": "10.1",
+ "size": 1050150,
  "notes": [
-  "Much bigger map during fights on small phones and phones held sideways.",
-  "Buttons no longer cover each other on small screens.",
-  "The guided start gives fight tips during a fight.",
-  "Damaged settings go back to normal by themselves."
+  "A firewall checks everything other players send before it gets into your game.",
+  "Blocks people who send broken or far too many messages. You can see and unblock them.",
+  "Choose who can come into a game you host: anyone with your code, ask you first, or nobody new.",
+  "Links, emails and phone numbers are hidden in chat."
  ],
- "sig": "dWhNNJr5vJvHVlg1LLuF0lM49W5B0j/PODd6oxQgFqHiaInVrMMq8YpW/otb/G+G/X4C9+9FneTp2WVsjq6iWhEX42O37xb+SciYLCUxpzuo1IE4rAaaTGyk3cfY+5QCaj7cTrY6gmKZXGON46a+3N0LfSfRFgulh0reaCv+QdnbacEVOgAacLllt18g2lpf3xe/nHSGiKp7iH+gLZkN629MniCVMVnXduEf1B/N1sb64OyuoInEV92c8ZoNGhWF43M3EDjvxLINqAOfEddc45OIgtZj3yyUaGfrVe7Vbu7chSYIm+GdxRp/QWLT6xeUuNnGNO8QeiSJofWfQb8VCQ=="
+ "sig": "deNGzBpWMiQvx0FfU5Hq+2lOQ+8dDXATHjSu3IJJuUIAEzAMbrKwbVSZQAhHKV9ObGgExyFWQNXk/bRGc36qSaf7j9/ukVs+p0oGYzkveQRox8SJSZpnDVdNnJir0FuVudbnPAqWMcjq8u7aJGC0jr6aaDqqxZCXTbOGQMydFwqtlq2a5BVQGAufZyXjBWAR80iKMZJxZUq6o2gSA9xocurzz92WRBF4sExNCs1Ck0HJl98MgZDt0EEOUcDVXoI/KdwmIAbfEi+ucfTBEHKYjRESq7En31otHHlOkkMBhM4ya9r9HbQdXctS5boKXx4rdxWcx1A9z8NoY/WonmiMhw=="
 }
