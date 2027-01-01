@@ -2,7 +2,7 @@
 
 A tabletop-style fantasy role-playing game. Lead up to ten heroes, explore nine realms, and play with or without a Dungeon Master.
 
-**Newest version: 9.0**
+**Newest version: 10.0**
 
 ## Download
 
@@ -26,12 +26,14 @@ Your saves stay. You need the internet for the update, but not to play. The game
 
 **No Updates button?** Your copy is older than version 7.4. Download it again from the table above.
 
-## What is new in 9.0
+## What is new in 10.0
 
-- 36 new tools for the Dungeon Master
-- DM only mode: the heroes play themselves and you run the world
-- Every hero has a personality, and you can try anything with a roll
-- A storyteller who describes new places and how bosses fall
+- An opening story scene, and credits at the end
+- Every place has its own sounds, drifting leaves, fireflies and warm light
+- Fights hit harder, with sparks, slow motion and music when you win
+- Turns always go from the highest roll to the lowest
+- DM mode is a switch, and you pick which heroes or monsters act on their own
+- Heroes on their own follow the main story
 
 ---
 

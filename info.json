@@ -1,13 +1,12 @@
 {
- "v": "9.0",
- "size": 1024486,
+ "v": "10.0",
+ "size": 1043895,
  "notes": [
-  "36 new tools for the Dungeon Master, under DM, Tools.",
-  "DM only mode: the heroes play themselves and you run the world.",
-  "Every hero has a personality. Try something, and roll for it.",
-  "The storyteller describes new places and how bosses fall.",
-  "Update notes and patch notes on the title screen.",
-  "The Sign in button goes away once this device has your account."
+  "An opening story scene, sounds for every place, warm light, and fights that hit harder.",
+  "Turns always go from the highest roll to the lowest.",
+  "DM mode has an on and off switch, and you pick who acts on their own.",
+  "Heroes on their own follow the main story.",
+  "Full screen and credits."
  ],
- "sig": "FCQQvImTnabQvR5WnBgzpYFIeppLm3dHxqupm03tV9/SbIFxqMOBiakHu6XiTLjU3wGvtUROWF3r3+hcgu3MZ8BNrLJTKzvh1BRqBQjGWSBOYQ3ceNH4cSCW833Mvq+xnyYGhXkreo01tao9Lm/qJzKNhkOfLJFEzrp4RVY5gLOLXlUbcrMzVpshOtrZw4mI9UUfnaQe4QrLwWLTT28K2/vc08maJaI09LUqz4dHfYElTvRW8Aefhwkb1poUakQEX5fhWXanTXh+lgfXK3G3h4OvT/7VWlKyGQKcN8sEi0qQYkwSYAvHeKcVq+O7s6eIOC5YQeTlXw7in8WbjJEM9Q=="
+ "sig": "RuOUtpuHzP+n/eYt8bgjiGQ3xV2p1NrJbgKYTN08G5PzXXxG55BzR5FLinig0okLoOkza8GtHOVq8bsZRC5Wr0c+A5LBSrefRYKpyH4ch4DZa1sXQ2J94wdSGrOSGxK3AFEShmnTZu6m/0090lGkCvYrvuupEWYym6T8d8fXRW1XBp34UFx3TihREAiUmqIfMrIBXK2MVwTOwmCBZzvkB2BmFzAg51vkFyVSc9Rzvs5Ui+RHsrnLYrvwX5HuOZojCO50J7o/SrDCYSkh9l4eM/PfAHoF6Cywdmaj2MnWXau1iyQfBLiQJkR4etJNSL0nfPvAUSGTbUcXSQWeaGGK+w=="
 }
