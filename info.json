@@ -1,11 +1,13 @@
 {
- "v": "8.1",
- "size": 969654,
+ "v": "9.0",
+ "size": 1024486,
  "notes": [
-  "Smoother fights: undo, damage preview, repeat and quick win",
-  "Easier bags: sell junk, lock, search and outfits",
-  "Tap to walk map, pins, heal everyone and favorites",
-  "The sign-in page closes after you sign in"
+  "36 new tools for the Dungeon Master, under DM, Tools.",
+  "DM only mode: the heroes play themselves and you run the world.",
+  "Every hero has a personality. Try something, and roll for it.",
+  "The storyteller describes new places and how bosses fall.",
+  "Update notes and patch notes on the title screen.",
+  "The Sign in button goes away once this device has your account."
  ],
- "sig": "vVu9Yi5t+ZOKTgBRRG7Mle6YQDU48q86ZhlhuJTUSKoCUm6LaV9DyNzyOdlDx32vo0JMcqtSZW7wZAUhJh8MTvVgkfFpTBZ8JH5iaCv8hLW0D34eBA2rsY98baTwQ4en8H+tSTCXGbczGS/alfNIp2h4G3jdrfckE4nnkHkL0I2w3RRPf9P3xwTvP5ku6EEJ9GE6H/XPimLLyRdyCpHQ62FHQQEoDmHMTeETUC80ecAUtUXS5uflDWDvz+Cjy8yOnHtSGpx31JWl5P0wcFt+MF55briVWv+yHQx8Ng0geHFAZLWuiCh5+3sw0iTha+R5ottFU3zncxrSP6iq4Pcz9g=="
+ "sig": "FCQQvImTnabQvR5WnBgzpYFIeppLm3dHxqupm03tV9/SbIFxqMOBiakHu6XiTLjU3wGvtUROWF3r3+hcgu3MZ8BNrLJTKzvh1BRqBQjGWSBOYQ3ceNH4cSCW833Mvq+xnyYGhXkreo01tao9Lm/qJzKNhkOfLJFEzrp4RVY5gLOLXlUbcrMzVpshOtrZw4mI9UUfnaQe4QrLwWLTT28K2/vc08maJaI09LUqz4dHfYElTvRW8Aefhwkb1poUakQEX5fhWXanTXh+lgfXK3G3h4OvT/7VWlKyGQKcN8sEi0qQYkwSYAvHeKcVq+O7s6eIOC5YQeTlXw7in8WbjJEM9Q=="
 }
