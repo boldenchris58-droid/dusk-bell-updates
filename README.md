@@ -2,7 +2,7 @@
 
 A tabletop-style fantasy role-playing game. Lead up to ten heroes, explore nine realms, and play with or without a Dungeon Master.
 
-**Newest version: 10.0.1**
+**Newest version: 10.0.2**
 
 ## Download
 
@@ -25,6 +25,13 @@ You only download the game once. After that, every version updates itself from t
 Your saves stay. You need the internet for the update, but not to play. The game can also look for updates once a day, if you say yes when it asks.
 
 **No Updates button?** Your copy is older than version 7.4. Download it again from the table above.
+
+## Fixed in 10.0.2
+
+- Much bigger map during fights on small phones and phones held sideways.
+- Buttons no longer cover each other on small screens.
+- The guided start gives fight tips during a fight.
+- Damaged settings go back to normal by themselves.
 
 ## Fixed in 10.0.1
 

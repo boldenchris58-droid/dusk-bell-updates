@@ -1,11 +1,11 @@
 {
- "v": "10.0.1",
- "size": 1044743,
+ "v": "10.0.2",
+ "size": 1045626,
  "notes": [
-  "A save that is damaged in one place repairs itself and still opens.",
-  "Fixed the Back button on the Papers page.",
-  "Fixed crashes with DM Undo, home-made monsters and lighting.",
-  "Fixed a crash when a friend asked for monsters just as a fight was starting."
+  "Much bigger map during fights on small phones and phones held sideways.",
+  "Buttons no longer cover each other on small screens.",
+  "The guided start gives fight tips during a fight.",
+  "Damaged settings go back to normal by themselves."
  ],
- "sig": "zy8qgscJUFoosDlT+MyIUNpr2vp4vDsT8O2Ry3QWlncOjuWVfWLIBdrdX/xk/aYFx6TnBwdBKqWQfHjYE19l1nAefmKaYkW4dvAPrPS0LrXYrAQrgjMOU+XmjYrMTUkdVU+ynhlU2RKQYBD7yMn57NiYZTZPoqVMBMlgONbYgVyFdQhqfYtNQ/2kVYX5l4dXq3lNex/NRbe0xM/tHBAirxJvNqyJRzZv7Z0dKRxn7TtaevUa1H6HtKrgCl8l6ASf2WpE4pLGV6//Rn/FUBulAQ3H+QxWqnx5wA4IEZcbQikJDij/BDCxX+l1OVjWTbk529y77FIUkAYV0bjqKpDQxg=="
+ "sig": "dWhNNJr5vJvHVlg1LLuF0lM49W5B0j/PODd6oxQgFqHiaInVrMMq8YpW/otb/G+G/X4C9+9FneTp2WVsjq6iWhEX42O37xb+SciYLCUxpzuo1IE4rAaaTGyk3cfY+5QCaj7cTrY6gmKZXGON46a+3N0LfSfRFgulh0reaCv+QdnbacEVOgAacLllt18g2lpf3xe/nHSGiKp7iH+gLZkN629MniCVMVnXduEf1B/N1sb64OyuoInEV92c8ZoNGhWF43M3EDjvxLINqAOfEddc45OIgtZj3yyUaGfrVe7Vbu7chSYIm+GdxRp/QWLT6xeUuNnGNO8QeiSJofWfQb8VCQ=="
 }
