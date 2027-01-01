@@ -1,10 +1,8 @@
 {
- "v": "10.2",
- "size": 1052659,
+ "v": "10.2.1",
+ "size": 1052826,
  "notes": [
-  "Turn off any button or bar on the screen: Menu, Buttons on screen.",
-  "Three quick choices: Everything, Fewer, or Just the map.",
-  "Anything you turn off can still be used from the Menu."
+  "Heal everyone is now a DM button. It only shows when DM mode is on and you are the DM."
  ],
- "sig": "eANmq50RUnAyOHhZ+eJ+I2+3PkkMDJspQykPrzKqjh3Y88UFUgRZrijhsaMShIA9xUmp0OmpjoNu63TbNJVap9YwJOTmULGGEVZswGY5kj2PYFWU8CIweeKRGrQvi+COZUl3hfnYI3iaGW9zaey76xXr8lOcZMMo8REHbkRA7EIl+T2q0vkJNS7qdZ48T6XT9EnudXjWIWrnoluZ2eUxZgAmVj9N39DaguIQNmEr1Ep1oMBbQQ1oBhrBaLBnTkHv1DRe19nJikZptRoREViw1aAJfnarcQUyIaRedB/n389eR0SKD7vkViLmu4aGZ3oz+WOothn9zf9+u7siegAL8A=="
+ "sig": "u6SLoCCbg73s7cJFr+bTQ1cXvCuVYyiL/jwQnhWsptSrjg46Qd3hRFSerD+WI9CFJJuTxzMTy5BtnucryN749pglRDkavgcaeTbPU/hpctYBauXOfKK+ZC4RRIn6oyo7Irb895end1KDxHGyG4Uly0FwimOaM/J8S29TqdlTX+vin75R/I2tIbxBGtIlqHX2cUqcej3HerpeRAtCN3vbiBaxyE6n5Vnm+IXNR/Mj2wu1IbLTNMZI3pXOTPNqixHxWC629T31fcjl6S3OBwOmYOhEHT3W841ya1IE6AlaR1KxkiQIHJoAtqbW0+l2wo1f2rbwjnDCxkgTQ9awTwlEHQ=="
 }
