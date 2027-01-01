@@ -1,11 +1,8 @@
 {
- "v": "10.1",
- "size": 1050150,
+ "v": "10.1.1",
+ "size": 1050184,
  "notes": [
-  "A firewall checks everything other players send before it gets into your game.",
-  "Blocks people who send broken or far too many messages. You can see and unblock them.",
-  "Choose who can come into a game you host: anyone with your code, ask you first, or nobody new.",
-  "Links, emails and phone numbers are hidden in chat."
+  "The Firewall button is no longer in Settings. Open it from the Menu, or from Privacy and terms."
  ],
- "sig": "deNGzBpWMiQvx0FfU5Hq+2lOQ+8dDXATHjSu3IJJuUIAEzAMbrKwbVSZQAhHKV9ObGgExyFWQNXk/bRGc36qSaf7j9/ukVs+p0oGYzkveQRox8SJSZpnDVdNnJir0FuVudbnPAqWMcjq8u7aJGC0jr6aaDqqxZCXTbOGQMydFwqtlq2a5BVQGAufZyXjBWAR80iKMZJxZUq6o2gSA9xocurzz92WRBF4sExNCs1Ck0HJl98MgZDt0EEOUcDVXoI/KdwmIAbfEi+ucfTBEHKYjRESq7En31otHHlOkkMBhM4ya9r9HbQdXctS5boKXx4rdxWcx1A9z8NoY/WonmiMhw=="
+ "sig": "mfwov2SW3HZCLmKFvuyLWKLi/LpGK5WPlwhArl4XYPBzmmLhlxIwwP+gF7ez9ChRs2iC6N6elkvK2z0/5NpDNPbnXdysQ1SQOLAY6UMCE3T1atJIFWLVSMUP3bU/CoHJfyYwF8F5J6KKNIeycEUFEXV7f7c/NCr/jIBn0Jzu9tjL2oynv2k6YVgFKhj6rpnPQPZJh1JHY0sK7svqxr+raggu33eK4q9gTdVT3WUy1D5PhxgVhymn6h7Zi0UAbCf4fEXOfbcONlKBgk8WPzIxQJ7vTlSKBCoEjaThKxHiobd0FONM9svzuQhksi3ltyWyqI64se3KcBLJVRASIgsPyw=="
 }

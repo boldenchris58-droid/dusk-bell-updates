@@ -2,7 +2,7 @@
 
 A tabletop-style fantasy role-playing game. Lead up to ten heroes, explore nine realms, and play with or without a Dungeon Master.
 
-**Newest version: 10.1**
+**Newest version: 10.1.1**
 
 ## Download
 
