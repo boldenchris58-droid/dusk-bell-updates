@@ -1,8 +1,10 @@
 {
- "v": "10.1.1",
- "size": 1050184,
+ "v": "10.2",
+ "size": 1052659,
  "notes": [
-  "The Firewall button is no longer in Settings. Open it from the Menu, or from Privacy and terms."
+  "Turn off any button or bar on the screen: Menu, Buttons on screen.",
+  "Three quick choices: Everything, Fewer, or Just the map.",
+  "Anything you turn off can still be used from the Menu."
  ],
- "sig": "mfwov2SW3HZCLmKFvuyLWKLi/LpGK5WPlwhArl4XYPBzmmLhlxIwwP+gF7ez9ChRs2iC6N6elkvK2z0/5NpDNPbnXdysQ1SQOLAY6UMCE3T1atJIFWLVSMUP3bU/CoHJfyYwF8F5J6KKNIeycEUFEXV7f7c/NCr/jIBn0Jzu9tjL2oynv2k6YVgFKhj6rpnPQPZJh1JHY0sK7svqxr+raggu33eK4q9gTdVT3WUy1D5PhxgVhymn6h7Zi0UAbCf4fEXOfbcONlKBgk8WPzIxQJ7vTlSKBCoEjaThKxHiobd0FONM9svzuQhksi3ltyWyqI64se3KcBLJVRASIgsPyw=="
+ "sig": "eANmq50RUnAyOHhZ+eJ+I2+3PkkMDJspQykPrzKqjh3Y88UFUgRZrijhsaMShIA9xUmp0OmpjoNu63TbNJVap9YwJOTmULGGEVZswGY5kj2PYFWU8CIweeKRGrQvi+COZUl3hfnYI3iaGW9zaey76xXr8lOcZMMo8REHbkRA7EIl+T2q0vkJNS7qdZ48T6XT9EnudXjWIWrnoluZ2eUxZgAmVj9N39DaguIQNmEr1Ep1oMBbQQ1oBhrBaLBnTkHv1DRe19nJikZptRoREViw1aAJfnarcQUyIaRedB/n389eR0SKD7vkViLmu4aGZ3oz+WOothn9zf9+u7siegAL8A=="
 }

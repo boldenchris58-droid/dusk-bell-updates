@@ -2,7 +2,7 @@
 
 A tabletop-style fantasy role-playing game. Lead up to ten heroes, explore nine realms, and play with or without a Dungeon Master.
 
-**Newest version: 10.1.1**
+**Newest version: 10.2**
 
 ## Download
 
@@ -25,6 +25,11 @@ You only download the game once. After that, every version updates itself from t
 Your saves stay. You need the internet for the update, but not to play. The game can also look for updates once a day, if you say yes when it asks.
 
 **No Updates button?** Your copy is older than version 7.4. Download it again from the table above.
+
+## What is new in 10.2
+
+- Turn off any button or bar on the screen. Quick choices: Everything, Fewer, or Just the map.
+- Anything you turn off can still be used from the Menu.
 
 ## What is new in 10.1
 
