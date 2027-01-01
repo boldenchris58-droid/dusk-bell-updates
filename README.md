@@ -2,7 +2,7 @@
 
 A tabletop-style fantasy role-playing game. Lead up to ten heroes, explore nine realms, and play with or without a Dungeon Master.
 
-**Newest version: 10.0**
+**Newest version: 10.0.1**
 
 ## Download
 
@@ -25,6 +25,12 @@ You only download the game once. After that, every version updates itself from t
 Your saves stay. You need the internet for the update, but not to play. The game can also look for updates once a day, if you say yes when it asks.
 
 **No Updates button?** Your copy is older than version 7.4. Download it again from the table above.
+
+## Fixed in 10.0.1
+
+- A save that is damaged in one place repairs itself and still opens.
+- The Back button on the Papers page works.
+- Crashes fixed: DM Undo on a home-made monster, lighting, and a friend asking for monsters just as a fight starts.
 
 ## What is new in 10.0
 

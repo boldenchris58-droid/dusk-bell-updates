@@ -1,12 +1,11 @@
 {
- "v": "10.0",
- "size": 1043895,
+ "v": "10.0.1",
+ "size": 1044743,
  "notes": [
-  "An opening story scene, sounds for every place, warm light, and fights that hit harder.",
-  "Turns always go from the highest roll to the lowest.",
-  "DM mode has an on and off switch, and you pick who acts on their own.",
-  "Heroes on their own follow the main story.",
-  "Full screen and credits."
+  "A save that is damaged in one place repairs itself and still opens.",
+  "Fixed the Back button on the Papers page.",
+  "Fixed crashes with DM Undo, home-made monsters and lighting.",
+  "Fixed a crash when a friend asked for monsters just as a fight was starting."
  ],
- "sig": "RuOUtpuHzP+n/eYt8bgjiGQ3xV2p1NrJbgKYTN08G5PzXXxG55BzR5FLinig0okLoOkza8GtHOVq8bsZRC5Wr0c+A5LBSrefRYKpyH4ch4DZa1sXQ2J94wdSGrOSGxK3AFEShmnTZu6m/0090lGkCvYrvuupEWYym6T8d8fXRW1XBp34UFx3TihREAiUmqIfMrIBXK2MVwTOwmCBZzvkB2BmFzAg51vkFyVSc9Rzvs5Ui+RHsrnLYrvwX5HuOZojCO50J7o/SrDCYSkh9l4eM/PfAHoF6Cywdmaj2MnWXau1iyQfBLiQJkR4etJNSL0nfPvAUSGTbUcXSQWeaGGK+w=="
+ "sig": "zy8qgscJUFoosDlT+MyIUNpr2vp4vDsT8O2Ry3QWlncOjuWVfWLIBdrdX/xk/aYFx6TnBwdBKqWQfHjYE19l1nAefmKaYkW4dvAPrPS0LrXYrAQrgjMOU+XmjYrMTUkdVU+ynhlU2RKQYBD7yMn57NiYZTZPoqVMBMlgONbYgVyFdQhqfYtNQ/2kVYX5l4dXq3lNex/NRbe0xM/tHBAirxJvNqyJRzZv7Z0dKRxn7TtaevUa1H6HtKrgCl8l6ASf2WpE4pLGV6//Rn/FUBulAQ3H+QxWqnx5wA4IEZcbQikJDij/BDCxX+l1OVjWTbk529y77FIUkAYV0bjqKpDQxg=="
 }
