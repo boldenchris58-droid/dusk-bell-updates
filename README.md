@@ -6,13 +6,33 @@ A tabletop-style fantasy role-playing game. Lead up to ten heroes, explore nine 
 
 ## Download
 
-- **[Desktop version](https://github.com/boldenchris58-droid/dusk-bell-updates/raw/main/downloads/The-Dusk-Bell-Desktop.zip)** for Windows, Mac and other computers
-- **[Tablet version](https://github.com/boldenchris58-droid/dusk-bell-updates/raw/main/downloads/The-Dusk-Bell-Tablet.zip)** for Android tablets and iPad
+| Version | For |
+| --- | --- |
+| **[Desktop](https://github.com/boldenchris58-droid/dusk-bell-updates/raw/main/downloads/The-Dusk-Bell-Desktop.zip)** | Windows, Mac and other computers |
+| **[Phone](https://github.com/boldenchris58-droid/dusk-bell-updates/raw/main/downloads/The-Dusk-Bell-Phone.zip)** | Android phones and iPhone |
+| **[Tablet](https://github.com/boldenchris58-droid/dusk-bell-updates/raw/main/downloads/The-Dusk-Bell-Tablet.zip)** | Android tablets and iPad |
 
 Open the ZIP after it downloads, then read **HOW TO PLAY.txt** inside. Windows and Android may warn you because the game is new and not from an app store.
 
-## Updates
+## Updating
 
-Already have the game? You do not need to download it again. On the main menu, tap **Updates**, then **Update now**. Your saves stay.
+You only download the game once. After that, every version updates itself from this page:
 
-The files `game.gz` and `info.json` are used by the Updates button. Please leave them where they are.
+1. Open the game and go to the main menu.
+2. Tap **Updates**, then **Look for updates**.
+3. Tap **Update now**, then **Start the new version**.
+
+Your saves stay. You need the internet for the update, but not to play. The game can also look for updates once a day, if you say yes when it asks.
+
+**No Updates button?** Your copy is older than version 7.4. Download it again from the table above.
+
+## What is new in 9.0
+
+- 36 new tools for the Dungeon Master
+- DM only mode: the heroes play themselves and you run the world
+- Every hero has a personality, and you can try anything with a roll
+- A storyteller who describes new places and how bosses fall
+
+---
+
+The files `game.gz` and `info.json` are what the Updates button reads. Please leave them where they are.
